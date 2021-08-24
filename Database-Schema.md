@@ -38,3 +38,59 @@
 * `restaurantId` references `Restaurants` table
 * many to many relationship, many users can make many reservations.
 
+## Reviews
+| column name | data type | details |
+| ----------- | --------- | ------- | 
+| id          | integer   | not null, primary key | 
+| userId | integer | not null, foreign key |
+| restaurantId| integer | not null, foreign key |
+| answer | string | not null |
+| liked | boolean ||
+
+* `userId` references `Users` table
+* `restaurantId` references `Restaurants` table
+* many to many relationship, many users can make many reviews.
+
+## bookmarks
+| column name | data type | details |
+| ----------- | --------- | ------- | 
+| userId | integer | not null, foreign key |
+| restaurantId| integer | not null, foreign key |
+
+* `userId` references `Users` table
+* `restaurantId` references `Restaurants` table
+* many to many relationship, many users can bookmark many restaurants.
+
+## cuisines
+| column name | data type | details |
+| ----------- | --------- | ------- | 
+| id | integer | not null, primary key|
+| cuisineType | string | not null |
+| restaurantId| integer | not null, foreign key |
+
+* `restaurantId` references `Restaurants` table
+* one to many relationship, one restaurant can have many cuisine type
+
+## images
+| column name | data type | details |
+| ----------- | --------- | ------- | 
+| id          | integer   | not null, primary key | 
+| userId | integer | not null, foreign key |
+| restaurantId| integer | not null, foreign key |
+| imgUrl | string | not null |
+
+* `userId` references `Users` table
+* `restaurantId` references `Restaurants` table
+* many to many relationship, many users can post many picture.
+
+## ratings
+| column name | data type | details |
+| ----------- | --------- | ------- | 
+| id          | integer   | not null, primary key | 
+| userId | integer | not null, foreign key |
+| restaurantId| integer | not null, foreign key |
+| rating | float | not null |
+
+* `userId` references `Users` table
+* `restaurantId` references `Restaurants` table
+* many to many relationship, many users can rate many restaurants.
