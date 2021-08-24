@@ -2,4 +2,4 @@ Welcome to the capstone wiki!
 A full-stack application clone of opentable.
 
 
-##  [Feature List]()
+##  [Feature List](https://github.com/tan004/capstone/wiki/Feature-List)
