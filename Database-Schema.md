@@ -5,7 +5,7 @@
 | id          | integer   | not null, primary key | 
 | username    | string    | not null, unique | 
 | email       | string    | not null, unique | 
-| icon   | string    | not null | 
+| icon   | string    | | 
 | hashedPassword | string | not null | 
 
 ## Restaurants
